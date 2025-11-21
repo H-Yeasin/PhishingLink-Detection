@@ -1,6 +1,8 @@
 from featureExtractor import featureExtraction
 from pycaret.classification import load_model, predict_model
 
+import utils.transport
+import utils.session
 # Load the pre-trained phishing detection model
 model = load_model('model/phishingdetection')
 
